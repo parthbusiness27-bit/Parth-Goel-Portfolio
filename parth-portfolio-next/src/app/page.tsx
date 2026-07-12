@@ -99,14 +99,14 @@ export default function Home() {
               </div>
             </div>
 
-            {/* Right Side: Massive Image Box */}
-            <div className="w-full sm:w-3/4 md:w-[40%] flex justify-center md:justify-end mt-4 md:mt-0">
-              <div className="w-full aspect-video md:aspect-[3/4] bg-black rounded-[2rem] md:rounded-[3rem] relative overflow-hidden shadow-[0_20px_50px_rgb(0,0,0,0.15)] group cursor-pointer border-[3px] border-white/80 dark:border-white/20 transition-all duration-500 hover:shadow-[0_30px_60px_rgb(0,0,0,0.2)] hover:-translate-y-2">
+            {/* Right Side: Image Box */}
+            <div className="w-full sm:w-3/4 md:w-[45%] lg:w-[40%] flex justify-center md:justify-end mt-4 md:mt-0">
+              <div className="w-full aspect-video md:aspect-[4/3] bg-black rounded-[2rem] md:rounded-[3rem] relative overflow-hidden shadow-[0_20px_50px_rgb(0,0,0,0.15)] group cursor-pointer border-[3px] border-white/80 dark:border-white/20 transition-all duration-500 hover:shadow-[0_30px_60px_rgb(0,0,0,0.2)] hover:-translate-y-2">
                  <Image 
                    src="/hero-pill-image.png" 
                    alt="Ad Creative Portfolio" 
                    fill 
-                   sizes="(max-width: 768px) 100vw, 40vw"
+                   sizes="(max-width: 768px) 100vw, 50vw"
                    className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out" 
                  />
               </div>
