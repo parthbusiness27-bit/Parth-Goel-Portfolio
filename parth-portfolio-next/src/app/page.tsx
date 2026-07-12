@@ -80,13 +80,18 @@ export default function Home() {
           <FadeIn delay={0.2} direction="up" className="max-w-6xl w-full flex flex-col items-center">
             <h2 className="text-2xl md:text-3xl font-['Instrument_Serif'] italic text-gray-500 dark:text-gray-400 mb-6 flex items-center gap-2 transition-colors">Hi, I'm Parth <span className="text-3xl">👋</span></h2>
             
-            <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-6 mb-2 w-full text-center">
+            <div className="flex flex-col items-center justify-center w-full text-center mb-6">
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-normal md:whitespace-nowrap leading-none text-gray-900 dark:text-white transition-colors">
-                Founder & CEO <span className="text-gray-500 dark:text-gray-400">at</span>
+                Founder & CEO <span className="text-gray-500 dark:text-gray-400">at</span>{' '}
+                <Link href="https://leadsclosr.com" target="_blank" rel="noopener noreferrer" className="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors underline decoration-2 underline-offset-[10px]">
+                  @LeadsClosr
+                </Link>
               </h1>
+            </div>
 
-              {/* Inline Image Pill */}
-              <div className="w-20 md:w-32 lg:w-44 h-10 md:h-14 lg:h-16 bg-black rounded-full relative overflow-hidden shadow-[0_20px_50px_rgb(0,0,0,0.15)] flex-shrink-0 group cursor-pointer border-[3px] border-white/80 dark:border-white/20 mt-2 md:mt-0 transition-colors mx-auto md:mx-0">
+            {/* Centered Image Pill */}
+            <div className="flex justify-center w-full my-8">
+              <div className="w-24 md:w-40 lg:w-48 h-12 md:h-16 lg:h-20 bg-black rounded-full relative overflow-hidden shadow-[0_20px_50px_rgb(0,0,0,0.15)] group cursor-pointer border-[3px] border-white/80 dark:border-white/20 transition-all duration-500 hover:shadow-[0_30px_60px_rgb(0,0,0,0.2)] hover:-translate-y-1 mx-auto">
                  <Image 
                    src="/hero-pill-image.png" 
                    alt="Ad Creative Portfolio" 
@@ -95,15 +100,9 @@ export default function Home() {
                    className="object-cover group-hover:scale-110 transition-transform duration-700 ease-out" 
                  />
               </div>
-
-              <div className="text-3xl sm:text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-normal md:whitespace-nowrap leading-none transition-colors">
-                <Link href="https://leadsclosr.com" target="_blank" rel="noopener noreferrer" className="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors underline decoration-2 underline-offset-[10px]">
-                  @LeadsClosr
-                </Link>
-              </div>
             </div>
 
-            <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-6 mt-2 md:mt-4 w-full text-center">
+            <div className="flex flex-col items-center justify-center w-full text-center mt-6">
               <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-normal md:whitespace-nowrap leading-none text-gray-900 dark:text-white transition-colors">
                 Ad Creative Expert <span className="text-gray-500 dark:text-gray-400">at</span>{' '}
                 <Link href="https://loopsocial-portfolio.vercel.app" target="_blank" rel="noopener noreferrer" className="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors underline decoration-2 underline-offset-[10px]">
