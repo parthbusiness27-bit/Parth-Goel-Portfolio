@@ -77,38 +77,39 @@ export default function Home() {
             </div>
           </FadeIn>
 
-          <FadeIn delay={0.2} direction="up" className="max-w-6xl w-full flex flex-col items-center">
-            <h2 className="text-2xl md:text-3xl font-['Instrument_Serif'] italic text-gray-500 dark:text-gray-400 mb-6 flex items-center gap-2 transition-colors">Hi, I'm Parth <span className="text-3xl">👋</span></h2>
-            
-            <div className="flex flex-col items-center justify-center w-full text-center mb-6">
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-normal md:whitespace-nowrap leading-none text-gray-900 dark:text-white transition-colors">
-                Founder & CEO <span className="text-gray-500 dark:text-gray-400">at</span>{' '}
-                <Link href="https://leadsclosr.com" target="_blank" rel="noopener noreferrer" className="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors underline decoration-2 underline-offset-[10px]">
-                  LeadsClosr
-                </Link>
-              </h1>
+          <FadeIn delay={0.2} direction="up" className="max-w-7xl w-full flex flex-col lg:flex-row items-center lg:items-stretch justify-between gap-12 lg:gap-8">
+            {/* Left Side: Headings */}
+            <div className="flex flex-col items-center lg:items-start text-center lg:text-left w-full lg:w-[55%]">
+              <h2 className="text-2xl md:text-3xl font-['Instrument_Serif'] italic text-gray-500 dark:text-gray-400 mb-8 flex items-center gap-2 transition-colors">Hi, I'm Parth <span className="text-3xl">👋</span></h2>
+              
+              <div className="flex flex-col gap-10 md:gap-14">
+                <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-normal leading-[1.15] text-gray-900 dark:text-white transition-colors">
+                  Founder & CEO <span className="text-gray-500 dark:text-gray-400">at</span>{' '}
+                  <Link href="https://leadsclosr.com" target="_blank" rel="noopener noreferrer" className="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors underline decoration-2 underline-offset-[10px]">
+                    LeadsClosr
+                  </Link>
+                </h1>
+
+                <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-normal leading-[1.15] text-gray-900 dark:text-white transition-colors">
+                  Ad Creative Expert <span className="text-gray-500 dark:text-gray-400">at</span>{' '}
+                  <Link href="https://loopsocial-portfolio.vercel.app" target="_blank" rel="noopener noreferrer" className="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors underline decoration-2 underline-offset-[10px]">
+                    Loopsocial
+                  </Link>
+                </h2>
+              </div>
             </div>
 
-            {/* Centered Image Pill */}
-            <div className="flex justify-center w-full my-8">
-              <div className="w-24 md:w-40 lg:w-48 h-12 md:h-16 lg:h-20 bg-black rounded-full relative overflow-hidden shadow-[0_20px_50px_rgb(0,0,0,0.15)] group cursor-pointer border-[3px] border-white/80 dark:border-white/20 transition-all duration-500 hover:shadow-[0_30px_60px_rgb(0,0,0,0.2)] hover:-translate-y-1 mx-auto">
+            {/* Right Side: Massive Image Box */}
+            <div className="w-full md:w-3/4 lg:w-[40%] flex justify-center lg:justify-end mt-4 lg:mt-0">
+              <div className="w-full aspect-video lg:aspect-[3/4] bg-black rounded-[2rem] lg:rounded-[3rem] relative overflow-hidden shadow-[0_20px_50px_rgb(0,0,0,0.15)] group cursor-pointer border-[3px] border-white/80 dark:border-white/20 transition-all duration-500 hover:shadow-[0_30px_60px_rgb(0,0,0,0.2)] hover:-translate-y-2">
                  <Image 
                    src="/hero-pill-image.png" 
                    alt="Ad Creative Portfolio" 
                    fill 
-                   sizes="(max-width: 768px) 150px, 200px"
-                   className="object-cover group-hover:scale-110 transition-transform duration-700 ease-out" 
+                   sizes="(max-width: 1024px) 100vw, 40vw"
+                   className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out" 
                  />
               </div>
-            </div>
-
-            <div className="flex flex-col items-center justify-center w-full text-center mt-6">
-              <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-normal md:whitespace-nowrap leading-none text-gray-900 dark:text-white transition-colors">
-                Ad Creative Expert <span className="text-gray-500 dark:text-gray-400">at</span>{' '}
-                <Link href="https://loopsocial-portfolio.vercel.app" target="_blank" rel="noopener noreferrer" className="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors underline decoration-2 underline-offset-[10px]">
-                  Loopsocial
-                </Link>
-              </h2>
             </div>
           </FadeIn>
 
