@@ -96,21 +96,21 @@ export default function Home() {
                  />
               </div>
 
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-normal md:whitespace-nowrap leading-none transition-colors">
+              <div className="text-3xl sm:text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-normal md:whitespace-nowrap leading-none transition-colors">
                 <span className="text-gray-500 dark:text-gray-400">at</span>{' '}
                 <Link href="https://leadsclosr.com" target="_blank" rel="noopener noreferrer" className="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors underline decoration-2 underline-offset-[10px]">
                   @LeadsClosr
                 </Link>
-              </h1>
+              </div>
             </div>
 
             <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-6 mt-2 md:mt-4 w-full text-center">
-              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-normal md:whitespace-nowrap leading-none text-gray-900 dark:text-white transition-colors">
+              <h2 className="text-3xl sm:text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-normal md:whitespace-nowrap leading-none text-gray-900 dark:text-white transition-colors">
                 Ad Creative Expert <span className="text-gray-500 dark:text-gray-400">at</span>{' '}
                 <Link href="https://loopsocial-portfolio.vercel.app" target="_blank" rel="noopener noreferrer" className="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors underline decoration-2 underline-offset-[10px]">
                   @Loopsocial
                 </Link>
-              </h1>
+              </h2>
             </div>
           </FadeIn>
 

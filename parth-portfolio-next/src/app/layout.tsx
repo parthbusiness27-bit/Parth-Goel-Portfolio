@@ -15,8 +15,34 @@ const fragmentMono = Fragment_Mono({
 })
 
 export const metadata: Metadata = {
-  title: 'Parth Portfolio',
-  description: 'Creative and animated portfolio',
+  title: 'Parth Goel | Founder & Ad Creative Expert',
+  description: 'Portfolio of Parth Goel, Founder of LeadsClosr and Loopsocial. Specializing in AI-driven client acquisition, SaaS sales, and ad creative strategy.',
+  keywords: ['Parth Goel', 'LeadsClosr', 'Loopsocial', 'Ad Creative', 'SaaS Founder', 'AI Tools', 'Client Acquisition', 'Vibe Coding', 'AI Video Generation'],
+  authors: [{ name: 'Parth Goel' }],
+  creator: 'Parth Goel',
+  openGraph: {
+    title: 'Parth Goel | Founder & Ad Creative Expert',
+    description: 'Portfolio of Parth Goel, Founder of LeadsClosr and Loopsocial. Specializing in AI-driven client acquisition, SaaS sales, and ad creative strategy.',
+    url: 'https://uptoparth.vercel.app',
+    siteName: 'Parth Goel Portfolio',
+    images: [
+      {
+        url: '/hero-pill-image.png',
+        width: 800,
+        height: 600,
+        alt: 'Parth Goel Portfolio',
+      }
+    ],
+    locale: 'en_US',
+    type: 'website',
+  },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Parth Goel | Founder & Ad Creative Expert',
+    description: 'Portfolio of Parth Goel, Founder of LeadsClosr and Loopsocial. Specializing in AI-driven client acquisition, SaaS sales, and ad creative strategy.',
+    creator: '@uptoparth',
+    images: ['/hero-pill-image.png'],
+  },
 }
 
 export default function RootLayout({
