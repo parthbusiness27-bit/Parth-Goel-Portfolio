@@ -77,9 +77,9 @@ export default function Home() {
             </div>
           </FadeIn>
 
-          <FadeIn delay={0.2} direction="up" className="max-w-7xl w-full flex flex-col lg:flex-row items-center lg:items-stretch justify-between gap-12 lg:gap-8">
+          <FadeIn delay={0.2} direction="up" className="max-w-7xl w-full flex flex-col md:flex-row items-center md:items-stretch justify-between gap-12 md:gap-8">
             {/* Left Side: Headings */}
-            <div className="flex flex-col items-center lg:items-start text-center lg:text-left w-full lg:w-[55%]">
+            <div className="flex flex-col items-center md:items-start text-center md:text-left w-full md:w-[55%]">
               <h2 className="text-2xl md:text-3xl font-['Instrument_Serif'] italic text-gray-500 dark:text-gray-400 mb-8 flex items-center gap-2 transition-colors">Hi, I'm Parth <span className="text-3xl">👋</span></h2>
               
               <div className="flex flex-col gap-10 md:gap-14">
@@ -100,13 +100,13 @@ export default function Home() {
             </div>
 
             {/* Right Side: Massive Image Box */}
-            <div className="w-full md:w-3/4 lg:w-[40%] flex justify-center lg:justify-end mt-4 lg:mt-0">
-              <div className="w-full aspect-video lg:aspect-[3/4] bg-black rounded-[2rem] lg:rounded-[3rem] relative overflow-hidden shadow-[0_20px_50px_rgb(0,0,0,0.15)] group cursor-pointer border-[3px] border-white/80 dark:border-white/20 transition-all duration-500 hover:shadow-[0_30px_60px_rgb(0,0,0,0.2)] hover:-translate-y-2">
+            <div className="w-full sm:w-3/4 md:w-[40%] flex justify-center md:justify-end mt-4 md:mt-0">
+              <div className="w-full aspect-video md:aspect-[3/4] bg-black rounded-[2rem] md:rounded-[3rem] relative overflow-hidden shadow-[0_20px_50px_rgb(0,0,0,0.15)] group cursor-pointer border-[3px] border-white/80 dark:border-white/20 transition-all duration-500 hover:shadow-[0_30px_60px_rgb(0,0,0,0.2)] hover:-translate-y-2">
                  <Image 
                    src="/hero-pill-image.png" 
                    alt="Ad Creative Portfolio" 
                    fill 
-                   sizes="(max-width: 1024px) 100vw, 40vw"
+                   sizes="(max-width: 768px) 100vw, 40vw"
                    className="object-cover group-hover:scale-105 transition-transform duration-700 ease-out" 
                  />
               </div>
