@@ -127,7 +127,7 @@ export default function Home() {
         </section>
 
         {/* About Section */}
-        <section id="about" className="py-24 px-6 max-w-6xl mx-auto z-10 relative">
+        <section id="about" className="py-16 md:py-24 px-6 max-w-6xl mx-auto z-10 relative">
           <FadeIn delay={0.1} direction="up">
             <h3 className="font-mono uppercase tracking-[0.2em] text-xs font-semibold text-gray-400 dark:text-gray-500 mb-8 border-b border-gray-300 dark:border-gray-800 pb-4 transition-colors">About me</h3>
           </FadeIn>
@@ -158,7 +158,7 @@ export default function Home() {
         </section>
 
         {/* Skills Section */}
-        <section id="skills" className="py-24 px-6 max-w-6xl mx-auto z-10 relative border-t border-gray-200/50 dark:border-gray-800/50 transition-colors">
+        <section id="skills" className="py-16 md:py-24 px-6 max-w-6xl mx-auto z-10 relative border-t border-gray-200/50 dark:border-gray-800/50 transition-colors">
           <FadeIn delay={0.1} direction="up">
             <h3 className="font-mono uppercase tracking-[0.2em] text-xs font-semibold text-gray-400 dark:text-gray-500 mb-16 border-b border-gray-300 dark:border-gray-800 pb-4 transition-colors">Skills</h3>
             
@@ -189,7 +189,7 @@ export default function Home() {
         </section>
 
         {/* Experience Section */}
-        <section id="experience" className="py-24 px-6 max-w-6xl mx-auto z-10 relative border-t border-gray-200/50 dark:border-gray-800/50 transition-colors">
+        <section id="experience" className="py-16 md:py-24 px-6 max-w-6xl mx-auto z-10 relative border-t border-gray-200/50 dark:border-gray-800/50 transition-colors">
           <FadeIn delay={0.1} direction="up">
             <h3 className="font-mono uppercase tracking-[0.2em] text-xs font-semibold text-gray-400 dark:text-gray-500 mb-16 border-b border-gray-300 dark:border-gray-800 pb-4 transition-colors">Experience</h3>
           </FadeIn>
@@ -243,7 +243,7 @@ export default function Home() {
         </section>
 
         {/* Achievements Banner */}
-        <section className="py-24 px-6 max-w-6xl mx-auto z-10 relative">
+        <section className="py-16 md:py-24 px-6 max-w-6xl mx-auto z-10 relative">
           <FadeIn delay={0.1} direction="up" className="text-center max-w-5xl mx-auto">
             <h2 className="text-3xl md:text-5xl lg:text-[70px] font-medium leading-[1.2] md:leading-[1.1] text-gray-900 dark:text-white tracking-tight transition-colors">
               Founded Loopsocial & LeadsClosr <span className="font-['Instrument_Serif'] italic font-normal text-gray-500 dark:text-gray-400 mx-1 md:mx-2 transition-colors">while studying</span> <br className="hidden lg:block"/> and working with clients across India to expand <span className="font-['Instrument_Serif'] italic font-normal text-gray-500 dark:text-gray-400 mx-1 md:mx-2 transition-colors">internationally</span>.
@@ -252,12 +252,12 @@ export default function Home() {
         </section>
 
         {/* Experience & Education Timelines */}
-        <section className="py-24 px-6 max-w-6xl mx-auto z-10 relative border-t border-gray-200/50 dark:border-gray-800/50 transition-colors">
+        <section className="py-16 md:py-24 px-6 max-w-6xl mx-auto z-10 relative border-t border-gray-200/50 dark:border-gray-800/50 transition-colors">
           <FadeIn delay={0.1} direction="up">
             <h3 className="font-mono uppercase tracking-[0.2em] text-xs font-semibold text-gray-400 dark:text-gray-500 mb-16 border-b border-gray-300 dark:border-gray-800 pb-4 transition-colors">Timeline</h3>
           </FadeIn>
           
-          <div className="grid md:grid-cols-2 gap-24">
+          <div className="grid md:grid-cols-2 gap-12 md:gap-24">
             {/* Experience */}
             <FadeIn delay={0.2} direction="up">
               <h4 className="font-['Instrument_Serif'] italic text-4xl mb-12 text-gray-900 dark:text-white transition-colors">Experience</h4>
@@ -303,7 +303,7 @@ export default function Home() {
         </section>
 
         {/* FAQ Section */}
-        <section id="faq" className="py-24 px-6 max-w-6xl mx-auto z-10 relative border-t border-gray-200/50 dark:border-gray-800/50 transition-colors">
+        <section id="faq" className="py-16 md:py-24 px-6 max-w-6xl mx-auto z-10 relative border-t border-gray-200/50 dark:border-gray-800/50 transition-colors">
           <div className="text-center mb-24">
             <FadeIn delay={0.1} direction="up">
                <h3 className="font-mono uppercase tracking-[0.2em] text-xs font-semibold text-gray-400 dark:text-gray-500 mb-6 transition-colors">FAQ</h3>
@@ -377,7 +377,7 @@ export default function Home() {
         </section>
 
         {/* Contact Section */}
-        <section id="contact" className="py-24 px-6 max-w-4xl mx-auto z-10 relative border-t border-gray-200/50 dark:border-gray-800/50 transition-colors">
+        <section id="contact" className="py-16 md:py-24 px-6 max-w-4xl mx-auto z-10 relative border-t border-gray-200/50 dark:border-gray-800/50 transition-colors">
           <FadeIn delay={0.1} direction="up">
             <h3 className="font-mono uppercase tracking-[0.2em] text-xs font-semibold text-gray-400 dark:text-gray-500 mb-6 transition-colors">Contact</h3>
             <h2 className="text-4xl md:text-5xl font-medium tracking-tight mb-6 text-gray-900 dark:text-white transition-colors">Let's build something.</h2>
@@ -408,7 +408,7 @@ export default function Home() {
 
         {/* Dark Footer (Floating Inset Design) */}
         <div className="p-4 md:p-6 pb-6 relative z-20">
-          <footer className="bg-[#050505] text-white rounded-[3rem] py-24 px-8 md:px-16 relative overflow-hidden flex flex-col items-center justify-between min-h-[650px] border border-gray-800 shadow-2xl">
+          <footer className="bg-[#050505] text-white rounded-[2rem] md:rounded-[3rem] py-16 md:py-24 px-6 md:px-16 relative overflow-hidden flex flex-col items-center justify-between min-h-[450px] md:min-h-[650px] border border-gray-800 shadow-2xl">
             
             {/* Subtle noise texture & Light beam gradient */}
             <div className="absolute inset-0 opacity-[0.03] pointer-events-none mix-blend-overlay" style={{ backgroundImage: 'url("data:image/svg+xml,%3Csvg viewBox=%220 0 200 200%22 xmlns=%22http://www.w3.org/2000/svg%22%3E%3Cfilter id=%22noiseFilter%22%3E%3CfeTurbulence type=%22fractalNoise%22 baseFrequency=%220.65%22 numOctaves=%223%22 stitchTiles=%22stitch%22/%3E%3C/filter%3E%3Crect width=%22100%25%22 height=%22100%25%22 filter=%22url(%23noiseFilter)%22/%3E%3C/svg%3E")' }}></div>
@@ -437,7 +437,7 @@ export default function Home() {
             </div>
 
             {/* Bottom Bar */}
-            <div className="w-full mx-auto mt-24 flex flex-col md:flex-row justify-between items-end gap-8 md:gap-0 relative z-10">
+            <div className="w-full mx-auto mt-16 md:mt-24 flex flex-col md:flex-row justify-between items-end gap-8 md:gap-0 relative z-10">
               
               {/* Copyright with top and bottom lines */}
               <div className="border-y border-gray-800 py-3 px-2 min-w-[200px]">
