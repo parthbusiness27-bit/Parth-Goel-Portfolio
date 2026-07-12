@@ -82,7 +82,7 @@ export default function Home() {
             
             <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-6 mb-2 w-full text-center">
               <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-normal md:whitespace-nowrap leading-none text-gray-900 dark:text-white transition-colors">
-                Founder & CEO
+                Founder & CEO <span className="text-gray-500 dark:text-gray-400">at</span>
               </h1>
 
               {/* Inline Image Pill */}
@@ -97,7 +97,6 @@ export default function Home() {
               </div>
 
               <div className="text-3xl sm:text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-normal md:whitespace-nowrap leading-none transition-colors">
-                <span className="text-gray-500 dark:text-gray-400">at</span>{' '}
                 <Link href="https://leadsclosr.com" target="_blank" rel="noopener noreferrer" className="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors underline decoration-2 underline-offset-[10px]">
                   @LeadsClosr
                 </Link>
