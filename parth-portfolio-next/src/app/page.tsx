@@ -64,6 +64,7 @@ export default function Home() {
             <Link href="#about" className="hover:text-black dark:hover:text-white transition-colors">About</Link>
             <Link href="#skills" className="hover:text-black dark:hover:text-white transition-colors">Skills</Link>
             <Link href="#experience" className="hover:text-black dark:hover:text-white transition-colors">Experience</Link>
+            <Link href="#faq" className="hover:text-black dark:hover:text-white transition-colors">FAQ</Link>
             <Link href="#contact" className="hover:text-black dark:hover:text-white transition-colors">Contact</Link>
           </div>
         </nav>
@@ -136,7 +137,7 @@ export default function Home() {
           <div className="grid md:grid-cols-[1.5fr_1fr] gap-12 lg:gap-16 items-start mt-8">
             <FadeIn delay={0.2} direction="up" className="flex flex-col gap-6">
               <p className="text-xl md:text-2xl font-light text-gray-800 dark:text-gray-300 leading-relaxed transition-colors">
-                I’m Parth Goel, a founder and creative specialist building two startups: <span className="font-['Instrument_Serif'] italic font-normal text-gray-900 dark:text-white text-2xl md:text-3xl transition-colors">LeadsClosr</span> and <span className="font-['Instrument_Serif'] italic font-normal text-gray-900 dark:text-white text-2xl md:text-3xl transition-colors">Loop Social</span>. My focus is on AI-driven systems and ad creative: taking a product or idea and turning it into a scalable acquisition engine or content that actually gets results, from concept through final execution.
+                I’m Parth Goel, a founder and creative specialist building two startups: <span className="font-['Instrument_Serif'] italic font-normal text-gray-900 dark:text-white text-2xl md:text-3xl transition-colors">LeadsClosr</span> and <span className="font-['Instrument_Serif'] italic font-normal text-gray-900 dark:text-white text-2xl md:text-3xl transition-colors">Loopsocial</span>. My focus is on AI-driven systems and ad creative: taking a product or idea and turning it into a scalable acquisition engine or content that actually gets results, from concept through final execution.
               </p>
               <p className="text-xl md:text-2xl font-light text-gray-800 dark:text-gray-300 leading-relaxed transition-colors">
                 I’m currently a student, which means I’ve learned to work efficiently — clear process, fast turnarounds, no wasted time between an idea and a finished deliverable, so that I can learn while building.
