@@ -113,8 +113,8 @@ export default function Home() {
             </div>
           </FadeIn>
 
-          <FadeIn delay={0.4} direction="up" className="max-w-2xl mx-auto mt-12">
-            <p className="text-gray-600 dark:text-gray-400 text-base md:text-lg mb-12 font-light leading-relaxed px-4 transition-colors">
+          <FadeIn delay={0.4} direction="up" className="max-w-4xl lg:max-w-5xl mx-auto mt-12 md:mt-16">
+            <p className="text-gray-600 dark:text-gray-400 text-base md:text-xl lg:text-2xl mb-12 font-light leading-relaxed px-4 transition-colors">
               I'm Parth, a student founder, athlete, and content creator based in Ludhiana, India. While studying and managing life, I'm building my two startup: Loopsocial, an AI-driven content agency, and LeadsClosr, an AI-powered client acquisition platform. This is just a start, learning while building and focusing on improvement not money. Let's figure out what's holding your growth back. Start fast. Stay lean enough long enough.
             </p>
           </FadeIn>
