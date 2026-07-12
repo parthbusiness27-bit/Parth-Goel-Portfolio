@@ -80,13 +80,13 @@ export default function Home() {
           <FadeIn delay={0.2} direction="up" className="max-w-6xl w-full flex flex-col items-center">
             <h2 className="text-2xl md:text-3xl font-['Instrument_Serif'] italic text-gray-500 dark:text-gray-400 mb-6 flex items-center gap-2 transition-colors">Hi, I'm Parth <span className="text-3xl">👋</span></h2>
             
-            <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-6 mb-2 w-full">
-              <h1 className="text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-nowrap leading-none text-gray-900 dark:text-white transition-colors">
+            <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-6 mb-2 w-full text-center">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-normal md:whitespace-nowrap leading-none text-gray-900 dark:text-white transition-colors">
                 Founder & CEO
               </h1>
 
               {/* Inline Image Pill */}
-              <div className="w-20 md:w-32 lg:w-44 h-10 md:h-14 lg:h-16 bg-black rounded-full relative overflow-hidden shadow-[0_20px_50px_rgb(0,0,0,0.15)] flex-shrink-0 group cursor-pointer border-[3px] border-white/80 dark:border-white/20 mt-2 md:mt-0 transition-colors">
+              <div className="w-20 md:w-32 lg:w-44 h-10 md:h-14 lg:h-16 bg-black rounded-full relative overflow-hidden shadow-[0_20px_50px_rgb(0,0,0,0.15)] flex-shrink-0 group cursor-pointer border-[3px] border-white/80 dark:border-white/20 mt-2 md:mt-0 transition-colors mx-auto md:mx-0">
                  <Image 
                    src="/hero-pill-image.png" 
                    alt="Ad Creative Portfolio" 
@@ -96,7 +96,7 @@ export default function Home() {
                  />
               </div>
 
-              <h1 className="text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-nowrap leading-none transition-colors">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-normal md:whitespace-nowrap leading-none transition-colors">
                 <span className="text-gray-500 dark:text-gray-400">at</span>{' '}
                 <Link href="https://leadsclosr.com" target="_blank" rel="noopener noreferrer" className="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors underline decoration-2 underline-offset-[10px]">
                   @LeadsClosr
@@ -104,8 +104,8 @@ export default function Home() {
               </h1>
             </div>
 
-            <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-6 mt-2 md:mt-4 w-full">
-              <h1 className="text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-nowrap leading-none text-gray-900 dark:text-white transition-colors">
+            <div className="flex flex-col md:flex-row items-center justify-center gap-4 md:gap-6 mt-2 md:mt-4 w-full text-center">
+              <h1 className="text-3xl sm:text-4xl md:text-5xl lg:text-[65px] tracking-tight font-medium whitespace-normal md:whitespace-nowrap leading-none text-gray-900 dark:text-white transition-colors">
                 Ad Creative Expert <span className="text-gray-500 dark:text-gray-400">at</span>{' '}
                 <Link href="https://loopsocial-portfolio.vercel.app" target="_blank" rel="noopener noreferrer" className="text-gray-500 dark:text-gray-400 hover:text-black dark:hover:text-white transition-colors underline decoration-2 underline-offset-[10px]">
                   @Loopsocial
@@ -148,11 +148,11 @@ export default function Home() {
               <div className="bg-white/40 dark:bg-white/5 backdrop-blur-2xl border border-white/60 dark:border-white/10 rounded-[2rem] p-8 shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:shadow-none hover:shadow-[0_20px_50px_rgb(0,0,0,0.08)] dark:hover:bg-white/10 transition-all duration-500 flex flex-col gap-6">
                 <h4 className="font-['Instrument_Serif'] italic text-2xl text-gray-900 dark:text-white transition-colors">Quick facts</h4>
                 <div className="flex flex-col gap-5 text-sm font-medium">
-                  <div className="flex justify-between items-center border-b border-gray-200/50 dark:border-gray-800 pb-3 transition-colors"><span className="text-gray-400 dark:text-gray-500 tracking-wide uppercase text-[10px]">Based in</span><span className="text-gray-900 dark:text-gray-200">Punjab, India</span></div>
-                  <div className="flex justify-between items-center border-b border-gray-200/50 dark:border-gray-800 pb-3 transition-colors"><span className="text-gray-400 dark:text-gray-500 tracking-wide uppercase text-[10px]">Education</span><span className="text-gray-900 dark:text-gray-200">Currently in Class 12</span></div>
-                  <div className="flex justify-between items-center border-b border-gray-200/50 dark:border-gray-800 pb-3 transition-colors"><span className="text-gray-400 dark:text-gray-500 tracking-wide uppercase text-[10px]">Currently</span><span className="text-gray-900 dark:text-gray-200">Founder, LeadsClosr & Loopsocial</span></div>
-                  <div className="flex justify-between items-center border-b border-gray-200/50 dark:border-gray-800 pb-3 transition-colors"><span className="text-gray-400 dark:text-gray-500 tracking-wide uppercase text-[10px]">Markets</span><span className="text-gray-900 dark:text-gray-200">India → US / Aus</span></div>
-                  <div className="flex justify-between items-center"><span className="text-gray-400 dark:text-gray-500 tracking-wide uppercase text-[10px] transition-colors">Status</span><span className="text-green-600 dark:text-green-400 bg-green-100/50 dark:bg-green-500/10 px-3 py-1 rounded-full text-xs transition-colors">Open to work</span></div>
+                  <div className="flex justify-between items-start gap-4 border-b border-gray-200/50 dark:border-gray-800 pb-3 transition-colors"><span className="text-gray-400 dark:text-gray-500 tracking-wide uppercase text-[10px] mt-0.5">Based in</span><span className="text-gray-900 dark:text-gray-200 text-right">Punjab, India</span></div>
+                  <div className="flex justify-between items-start gap-4 border-b border-gray-200/50 dark:border-gray-800 pb-3 transition-colors"><span className="text-gray-400 dark:text-gray-500 tracking-wide uppercase text-[10px] mt-0.5">Education</span><span className="text-gray-900 dark:text-gray-200 text-right">Currently in Class 12</span></div>
+                  <div className="flex justify-between items-start gap-4 border-b border-gray-200/50 dark:border-gray-800 pb-3 transition-colors"><span className="text-gray-400 dark:text-gray-500 tracking-wide uppercase text-[10px] mt-0.5">Currently</span><span className="text-gray-900 dark:text-gray-200 text-right">Founder, LeadsClosr & Loopsocial</span></div>
+                  <div className="flex justify-between items-start gap-4 border-b border-gray-200/50 dark:border-gray-800 pb-3 transition-colors"><span className="text-gray-400 dark:text-gray-500 tracking-wide uppercase text-[10px] mt-0.5">Markets</span><span className="text-gray-900 dark:text-gray-200 text-right">India → US / Aus</span></div>
+                  <div className="flex justify-between items-start gap-4"><span className="text-gray-400 dark:text-gray-500 tracking-wide uppercase text-[10px] mt-1.5 transition-colors">Status</span><span className="text-green-600 dark:text-green-400 bg-green-100/50 dark:bg-green-500/10 px-3 py-1 rounded-full text-xs transition-colors text-right">Open to work</span></div>
                 </div>
               </div>
             </FadeIn>
@@ -247,8 +247,8 @@ export default function Home() {
         {/* Achievements Banner */}
         <section className="py-24 px-6 max-w-6xl mx-auto z-10 relative">
           <FadeIn delay={0.1} direction="up" className="text-center max-w-5xl mx-auto">
-            <h2 className="text-4xl md:text-5xl lg:text-[70px] font-medium leading-[1.1] text-gray-900 dark:text-white tracking-tight transition-colors">
-              Founded Loopsocial & LeadsClosr <span className="font-['Instrument_Serif'] italic font-normal text-gray-500 dark:text-gray-400 mx-2 transition-colors">while studying</span> <br className="hidden lg:block"/> and working with clients across India to expand <span className="font-['Instrument_Serif'] italic font-normal text-gray-500 dark:text-gray-400 mx-2 transition-colors">internationally</span>.
+            <h2 className="text-3xl md:text-5xl lg:text-[70px] font-medium leading-[1.2] md:leading-[1.1] text-gray-900 dark:text-white tracking-tight transition-colors">
+              Founded Loopsocial & LeadsClosr <span className="font-['Instrument_Serif'] italic font-normal text-gray-500 dark:text-gray-400 mx-1 md:mx-2 transition-colors">while studying</span> <br className="hidden lg:block"/> and working with clients across India to expand <span className="font-['Instrument_Serif'] italic font-normal text-gray-500 dark:text-gray-400 mx-1 md:mx-2 transition-colors">internationally</span>.
             </h2>
           </FadeIn>
         </section>
@@ -360,13 +360,13 @@ export default function Home() {
                     onClick={() => toggleFaq(i)}
                   >
                     <div className="flex justify-between items-center">
-                      <h4 className="text-2xl font-medium text-gray-900 dark:text-white group-hover:text-gray-500 dark:group-hover:text-gray-300 transition-colors pr-8">{faq.q}</h4>
-                      <span className={`text-3xl font-light transition-transform duration-500 flex-shrink-0 ${openFaq === i ? 'rotate-45 text-black dark:text-white' : 'text-gray-400 dark:text-gray-600'}`}>
+                      <h4 className="text-xl md:text-2xl font-medium text-gray-900 dark:text-white group-hover:text-gray-500 dark:group-hover:text-gray-300 transition-colors pr-4 md:pr-8">{faq.q}</h4>
+                      <span className={`text-2xl md:text-3xl font-light transition-transform duration-500 flex-shrink-0 ${openFaq === i ? 'rotate-45 text-black dark:text-white' : 'text-gray-400 dark:text-gray-600'}`}>
                         +
                       </span>
                     </div>
-                    <div className={`overflow-hidden transition-all duration-500 ease-in-out ${openFaq === i ? 'max-h-[200px] mt-6 opacity-100' : 'max-h-0 opacity-0'}`}>
-                      <p className="text-gray-600 dark:text-gray-400 font-light leading-relaxed pr-8 text-lg transition-colors">
+                    <div className={`overflow-hidden transition-all duration-500 ease-in-out ${openFaq === i ? 'max-h-[300px] md:max-h-[200px] mt-6 opacity-100' : 'max-h-0 opacity-0'}`}>
+                      <p className="text-gray-600 dark:text-gray-400 font-light leading-relaxed pr-4 md:pr-8 text-base md:text-lg transition-colors">
                         {faq.a}
                       </p>
                     </div>
@@ -419,7 +419,7 @@ export default function Home() {
             {/* Center Content */}
             <div className="relative z-10 flex flex-col items-center justify-center flex-grow text-center w-full max-w-3xl mx-auto">
               <FadeIn delay={0.1} direction="up">
-                <h2 className="text-6xl md:text-8xl lg:text-[110px] font-medium tracking-tight mb-8 flex gap-3 justify-center">
+                <h2 className="text-5xl md:text-8xl lg:text-[110px] font-medium tracking-tight mb-8 flex flex-col sm:flex-row gap-1 sm:gap-3 justify-center items-center">
                   <span className="text-white">Let's</span>
                   <span className="text-[#666666]">Connect</span>
                 </h2>
