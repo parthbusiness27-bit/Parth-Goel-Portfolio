@@ -165,9 +165,9 @@ export default function Home() {
             <div className="flex flex-col md:flex-row gap-12 lg:gap-24">
               <div className="flex-1">
                 <h4 className="font-['Instrument_Serif'] italic text-3xl md:text-4xl text-gray-900 dark:text-white mb-8 transition-colors">Tech & Creative</h4>
-                <div className="flex flex-wrap gap-3">
+                <div className="flex flex-wrap gap-2 md:gap-3">
                   {['Vibe Coding Expert', 'AI Tools Specialist', 'AI Video Generation', 'AI Prompting', 'Artificial Intelligence (AI)', 'AI-Driven Content', 'Video Editing', 'Content Creation', 'Content Strategy', 'Content Marketing', 'Brand Strategy', 'Personal Branding'].map(skill => (
-                    <span key={skill} className="bg-white/50 dark:bg-white/5 backdrop-blur-md border border-white/80 dark:border-white/10 px-6 py-3 rounded-full text-gray-800 dark:text-gray-300 text-sm md:text-base font-medium shadow-[0_4px_15px_rgb(0,0,0,0.03)] dark:shadow-none hover:-translate-y-1 hover:shadow-[0_8px_20px_rgb(0,0,0,0.06)] dark:hover:bg-white/10 transition-all duration-300 cursor-default">
+                    <span key={skill} className="bg-white/50 dark:bg-white/5 backdrop-blur-md border border-white/80 dark:border-white/10 px-3 py-1.5 md:px-6 md:py-3 rounded-full text-gray-800 dark:text-gray-300 text-[11px] sm:text-xs md:text-base font-medium shadow-[0_4px_15px_rgb(0,0,0,0.03)] dark:shadow-none hover:-translate-y-1 hover:shadow-[0_8px_20px_rgb(0,0,0,0.06)] dark:hover:bg-white/10 transition-all duration-300 cursor-default flex-grow text-center">
                       {skill}
                     </span>
                   ))}
@@ -176,9 +176,9 @@ export default function Home() {
               
               <div className="flex-1">
                 <h4 className="font-['Instrument_Serif'] italic text-3xl md:text-4xl text-gray-900 dark:text-white mb-8 transition-colors">Business & Marketing</h4>
-                <div className="flex flex-wrap gap-3">
-                  {['SaaS Sales', 'Software as a Service (SaaS)', 'Client Acquisition', 'Lead Generation', 'Social Media Outreach', 'Social Media Marketing', 'Social Media Management', 'Digital Marketing', 'Marketing', 'Agency Management'].map(skill => (
-                     <span key={skill} className="bg-white/50 dark:bg-white/5 backdrop-blur-md border border-white/80 dark:border-white/10 px-6 py-3 rounded-full text-gray-800 dark:text-gray-300 text-sm md:text-base font-medium shadow-[0_4px_15px_rgb(0,0,0,0.03)] dark:shadow-none hover:-translate-y-1 hover:shadow-[0_8px_20px_rgb(0,0,0,0.06)] dark:hover:bg-white/10 transition-all duration-300 cursor-default">
+                <div className="flex flex-wrap gap-2 md:gap-3">
+                  {['Client Acquisition', 'Lead Generation', 'Social Media Outreach', 'Social Media Marketing', 'Social Media Management', 'Digital Marketing', 'Marketing', 'Agency Management'].map(skill => (
+                     <span key={skill} className="bg-white/50 dark:bg-white/5 backdrop-blur-md border border-white/80 dark:border-white/10 px-3 py-1.5 md:px-6 md:py-3 rounded-full text-gray-800 dark:text-gray-300 text-[11px] sm:text-xs md:text-base font-medium shadow-[0_4px_15px_rgb(0,0,0,0.03)] dark:shadow-none hover:-translate-y-1 hover:shadow-[0_8px_20px_rgb(0,0,0,0.06)] dark:hover:bg-white/10 transition-all duration-300 cursor-default flex-grow text-center">
                        {skill}
                      </span>
                   ))}
