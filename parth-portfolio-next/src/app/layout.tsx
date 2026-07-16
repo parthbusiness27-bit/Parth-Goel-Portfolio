@@ -27,9 +27,9 @@ export const metadata: Metadata = {
     siteName: 'Parth Goel Portfolio',
     images: [
       {
-        url: '/hero-pill-image.png',
-        width: 800,
-        height: 600,
+        url: '/og-image.png',
+        width: 1200,
+        height: 630,
         alt: 'Parth Goel Portfolio',
       }
     ],
@@ -41,7 +41,7 @@ export const metadata: Metadata = {
     title: 'Parth Goel | Founder & Ad Creative Expert',
     description: 'Portfolio of Parth Goel, Founder of LeadsClosr and Loopsocial. Specializing in AI-driven client acquisition, SaaS sales, and ad creative strategy.',
     creator: '@uptoparth',
-    images: ['/hero-pill-image.png'],
+    images: ['/og-image.png'],
   },
 }
 
